@@ -1,0 +1,5 @@
+questions: 
+
+Does Sanchay CRM replace my existing portfolio software like Investwell?
+How does Sanchay CRM automate the resolution of SIP failures?
+My clients often send random requests like 'Stop SIP' via WhatsApp. Do I need to manually read these and create tasks in the CRM?
